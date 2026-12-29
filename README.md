@@ -11,20 +11,6 @@ A parameterized 8/16/32-bit ALU in Verilog that compares four designs using Icar
 | 2 | Per-unit AND isolation |
 | 3 | Per-unit latch isolation |
 
-## Repository structure
-
-    rtl/               ALU design
-    tb/                testbenches
-    results/           measured CSV files
-    docs/screenshots/  simulation outputs
-    docs/reports/      project reports
-    run.bat            8, 16 and 32-bit experiments
-    run_wave.bat       waveform demo
-
-## Run (Windows)
-
-    .\run.bat
-    .\run_wave.bat
 
 ## Method
 - Self-checking against a reference model (directed and random tests).
